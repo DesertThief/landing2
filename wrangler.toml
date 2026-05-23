@@ -1,6 +1,6 @@
 name = "regproof"
 compatibility_date = "2024-12-01"
 
-[build]
-command = "npm run build"
-output = "dist"
+
+[assets]
+directory = "./dist"
