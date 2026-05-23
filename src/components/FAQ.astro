@@ -1,0 +1,101 @@
+<section id="faq" class="relative py-28 md:py-36 overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-b from-base via-surface/30 to-base" />
+  <div class="absolute top-0 left-0 right-0 section-divider" />
+
+  <div class="relative mx-auto max-w-3xl px-6">
+    <div class="text-center mb-16">
+      <span class="reveal mb-5 inline-flex items-center gap-2 rounded-full border border-teal/12 bg-teal/6 px-4 py-1">
+        <span class="text-[0.7rem] font-semibold tracking-widest text-teal-light uppercase">FAQ</span>
+      </span>
+      <h2 class="reveal reveal-delay-1 text-4xl font-bold text-white md:text-5xl" style="font-family: var(--font-display);">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="space-y-3">
+      <div class="reveal reveal-delay-1 faq-item rounded-2xl border border-border bg-elevated/30 overflow-hidden transition-all duration-300 cursor-pointer" tabindex="0">
+        <button class="faq-trigger w-full flex items-center justify-between p-5 md:p-6 text-left" aria-expanded="false">
+          <span class="text-sm font-semibold text-white pr-4">How long does integration take?</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" class="faq-chevron shrink-0 text-text-muted transition-transform duration-300"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+          <div class="px-5 md:px-6 pb-5 md:pb-6 text-sm text-text-secondary leading-relaxed">
+            Most customers are fully integrated within 30 minutes. Our webhook-first architecture means you add one endpoint URL to your compliance stack. No SDK installation, no agent deployment, no changes to analyst workflows.
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-2 faq-item rounded-2xl border border-border bg-elevated/30 overflow-hidden transition-all duration-300 cursor-pointer" tabindex="0">
+        <button class="faq-trigger w-full flex items-center justify-between p-5 md:p-6 text-left" aria-expanded="false">
+          <span class="text-sm font-semibold text-white pr-4">Can we keep using our existing compliance tools?</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" class="faq-chevron shrink-0 text-text-muted transition-transform duration-300"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+          <div class="px-5 md:px-6 pb-5 md:pb-6 text-sm text-text-secondary leading-relaxed">
+            Absolutely. Regproof sits on top of your existing stack. Your analysts keep using Zendesk, Hawk AI, Veriff, or whatever tools they rely on. When a case closes, we automatically receive the payload and handle the evidence vaulting — zero disruption to daily workflows.
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-3 faq-item rounded-2xl border border-border bg-elevated/30 overflow-hidden transition-all duration-300 cursor-pointer" tabindex="0">
+        <button class="faq-trigger w-full flex items-center justify-between p-5 md:p-6 text-left" aria-expanded="false">
+          <span class="text-sm font-semibold text-white pr-4">How does the CMK encryption work?</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" class="faq-chevron shrink-0 text-text-muted transition-transform duration-300"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+          <div class="px-5 md:px-6 pb-5 md:pb-6 text-sm text-text-secondary leading-relaxed">
+            Customer-Managed Keys (CMK) means you generate and hold the encryption keys. We never have access to your plaintext data. Even in the event of a server breach, attackers only find encrypted ciphertext. You can also integrate with your existing KMS infrastructure.
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-4 faq-item rounded-2xl border border-border bg-elevated/30 overflow-hidden transition-all duration-300 cursor-pointer" tabindex="0">
+        <button class="faq-trigger w-full flex items-center justify-between p-5 md:p-6 text-left" aria-expanded="false">
+          <span class="text-sm font-semibold text-white pr-4">What makes the eIDAS seal legally binding?</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" class="faq-chevron shrink-0 text-text-muted transition-transform duration-300"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+          <div class="px-5 md:px-6 pb-5 md:pb-6 text-sm text-text-secondary leading-relaxed">
+            eIDAS (Electronic Identification, Authentication and Trust Services) is the EU regulation that gives qualified electronic timestamps the same legal weight as physical signatures. Our Qualified Trust Service Provider issues timestamps that mathematically prove when a document was sealed and guarantee zero alteration since — admissible in all EU courts.
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-5 faq-item rounded-2xl border border-border bg-elevated/30 overflow-hidden transition-all duration-300 cursor-pointer" tabindex="0">
+        <button class="faq-trigger w-full flex items-center justify-between p-5 md:p-6 text-left" aria-expanded="false">
+          <span class="text-sm font-semibold text-white pr-4">Is my data hosted in the EU?</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" class="faq-chevron shrink-0 text-text-muted transition-transform duration-300"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300">
+          <div class="px-5 md:px-6 pb-5 md:pb-6 text-sm text-text-secondary leading-relaxed">
+            Yes. All data is hosted exclusively on Scaleway's EU-based infrastructure in France and the Netherlands. We maintain zero infrastructure on AWS, GCP, or Azure. This eliminates CLOUD Act exposure and ensures full DORA and GDPR compliance for your historical data.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const trigger = item.querySelector('.faq-trigger');
+    const answer = item.querySelector('.faq-answer');
+    const chevron = item.querySelector('.faq-chevron');
+
+    trigger.addEventListener('click', () => {
+      const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+
+      document.querySelectorAll('.faq-item').forEach(other => {
+        other.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+        other.querySelector('.faq-answer').style.maxHeight = '0';
+        other.querySelector('.faq-chevron').style.transform = 'rotate(0deg)';
+        other.classList.remove('border-teal/15');
+      });
+
+      if (!isOpen) {
+        trigger.setAttribute('aria-expanded', 'true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        chevron.style.transform = 'rotate(180deg)';
+        item.classList.add('border-teal/15');
+      }
+    });
+  });
+</script>

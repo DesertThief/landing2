@@ -1,0 +1,112 @@
+<section id="pricing" class="relative py-28 md:py-36 overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-b from-base via-surface/50 to-base" />
+  <div class="absolute top-0 left-0 right-0 section-divider" />
+
+  <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] h-[700px] bg-teal/5 rounded-full blur-[200px]" />
+
+  <div class="relative mx-auto max-w-7xl px-6">
+    <div class="max-w-2xl mb-12">
+      <span class="reveal mb-5 inline-flex items-center gap-2 rounded-full border border-teal/12 bg-teal/6 px-4 py-1">
+        <span class="text-[0.7rem] font-semibold tracking-widest text-teal-light uppercase">Pricing</span>
+      </span>
+      <h2 class="reveal reveal-delay-1 text-4xl font-bold text-white md:text-5xl" style="font-family: var(--font-display);">Predictable Pricing. <span class="gradient-text">No Surprises.</span></h2>
+      <p class="reveal reveal-delay-2 mt-5 text-base text-text-secondary max-w-lg">
+        No per-seat fees. No per-bundle charges. Just a flat subscription based on case volume.
+      </p>
+    </div>
+
+    <div class="reveal reveal-delay-3 flex items-center justify-center gap-4 mb-14">
+      <span class="text-sm font-medium text-text-secondary" id="toggle-label-month">Monthly</span>
+      <button id="billing-toggle" class="relative w-14 h-7 rounded-full bg-elevated-2 border border-border cursor-pointer transition-all duration-300 hover:border-teal/30" aria-label="Toggle billing period">
+        <span class="absolute top-0.5 left-0.5 w-6 h-6 rounded-full bg-teal transition-all duration-300" id="toggle-knob" />
+      </button>
+      <span class="text-sm font-medium text-white" id="toggle-label-year">Annual <span class="text-[11px] text-teal font-semibold">Save ~17%</span></span>
+    </div>
+
+    <div class="mx-auto grid max-w-5xl gap-6 lg:gap-8 md:grid-cols-3">
+      <div class="reveal reveal-delay-1 card p-8 flex flex-col">
+        <h3 class="text-lg font-bold text-white mb-1" style="font-family: var(--font-display);">Starter</h3>
+        <p class="text-sm text-text-muted mb-6">For growing operations</p>
+        <div class="mb-8">
+          <span class="text-4xl font-extrabold text-white" style="font-family: var(--font-display);" data-monthly="€1,000" data-annual="€10,000">€1,000</span>
+          <span class="text-text-muted text-sm" data-monthly-suffix="/month" data-annual-suffix="/year">/month</span>
+          <div class="text-[11px] text-teal mt-1 hidden annual-save" data-monthly="" data-annual="Save €2,000/yr">Save €2,000/yr</div>
+        </div>
+        <ul class="space-y-3.5 mb-8 flex-1">
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>1,000 cases / month</li>
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Unlimited auditor access</li>
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>250GB encrypted storage</li>
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>eIDAS PDF/A-3 bundling</li>
+        </ul>
+        <a href="#cta" class="ripple block rounded-xl border border-border bg-elevated/40 px-6 py-3.5 text-center text-sm font-semibold text-text transition-all hover:bg-elevated-2">Get Started</a>
+      </div>
+
+      <div class="reveal reveal-delay-2 card card-highlight p-8 flex flex-col relative">
+        <div class="absolute top-5 right-6 rounded-full bg-gradient-to-r from-teal to-violet px-3 py-1"><span class="text-[11px] font-bold text-base uppercase tracking-wider">Popular</span></div>
+        <h3 class="text-lg font-bold text-white mb-1" style="font-family: var(--font-display);">Professional</h3>
+        <p class="text-sm text-text-muted mb-6">For scaling fintechs</p>
+        <div class="mb-8">
+          <span class="text-4xl font-extrabold text-white" style="font-family: var(--font-display);" data-monthly="€2,500" data-annual="€25,000">€2,500</span>
+          <span class="text-text-muted text-sm" data-monthly-suffix="/month" data-annual-suffix="/year">/month</span>
+          <div class="text-[11px] text-teal mt-1 hidden annual-save" data-monthly="" data-annual="Save €5,000/yr">Save €5,000/yr</div>
+        </div>
+        <ul class="space-y-3.5 mb-8 flex-1">
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>5,000 cases / month</li>
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Unlimited auditor access</li>
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>500GB encrypted storage</li>
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Slack/Teams health alerts</li>
+        </ul>
+        <a href="#cta" class="ripple block rounded-xl bg-gradient-to-r from-teal to-violet px-6 py-3.5 text-center text-sm font-bold text-base transition-all hover:shadow-lg hover:shadow-teal/20">Get Started</a>
+      </div>
+
+      <div class="reveal reveal-delay-3 card p-8 flex flex-col">
+        <h3 class="text-lg font-bold text-white mb-1" style="font-family: var(--font-display);">Enterprise</h3>
+        <p class="text-sm text-text-muted mb-6">For high-volume operations</p>
+        <div class="mb-8">
+          <span class="text-4xl font-extrabold text-white" style="font-family: var(--font-display);">Custom</span>
+        </div>
+        <ul class="space-y-3.5 mb-8 flex-1">
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Unlimited cases / month</li>
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Custom storage & retention</li>
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>White-glove legacy migration</li>
+          <li class="flex items-center gap-3 text-sm text-text-secondary"><div class="flex h-6 w-6 items-center justify-center rounded-full bg-teal/8 shrink-0"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" class="text-teal"><path d="M13.3 2.7L5 11 2.7 8.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Dedicated support & SLA</li>
+        </ul>
+        <a href="#cta" class="ripple block rounded-xl border border-border bg-elevated/40 px-6 py-3.5 text-center text-sm font-semibold text-text transition-all hover:bg-elevated-2">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="reveal reveal-delay-4 mx-auto mt-10 max-w-3xl rounded-2xl border border-border bg-elevated/40 p-6 text-center">
+      <p class="text-sm text-text-muted">Data storage tiering available beyond included limits &bull; Legacy Migration Service available as one-time engagement</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  const toggle = document.getElementById('billing-toggle');
+  const knob = document.getElementById('toggle-knob');
+  const labels = { month: document.getElementById('toggle-label-month'), year: document.getElementById('toggle-label-year') };
+  let isAnnual = false;
+
+  toggle?.addEventListener('click', () => {
+    isAnnual = !isAnnual;
+    const offset = isAnnual ? '28px' : '2px';
+    knob.style.transform = `translateX(${offset})`;
+    labels.month.classList.toggle('text-white', !isAnnual);
+    labels.month.classList.toggle('text-text-secondary', isAnnual);
+    labels.year.classList.toggle('text-white', isAnnual);
+    labels.year.classList.toggle('text-text-secondary', !isAnnual);
+
+    document.querySelectorAll('[data-monthly]').forEach(el => {
+      const newVal = isAnnual ? el.dataset.annual : el.dataset.monthly;
+      const suffix = isAnnual ? el.dataset.annualSuffix : el.dataset.monthlySuffix;
+      if (newVal) el.textContent = newVal;
+      if (suffix) el.textContent = suffix;
+    });
+
+    document.querySelectorAll('.annual-save').forEach(el => {
+      const val = isAnnual ? el.dataset.annual : el.dataset.monthly;
+      el.classList.toggle('hidden', !isAnnual);
+      if (val) el.textContent = val;
+    });
+  });
+</script>
