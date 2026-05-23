@@ -98,8 +98,11 @@
 
     document.querySelectorAll('[data-monthly]').forEach(el => {
       const newVal = isAnnual ? el.dataset.annual : el.dataset.monthly;
-      const suffix = isAnnual ? el.dataset.annualSuffix : el.dataset.monthlySuffix;
       if (newVal) el.textContent = newVal;
+    });
+
+    document.querySelectorAll('[data-monthly-suffix]').forEach(el => {
+      const suffix = isAnnual ? el.dataset.annualSuffix : el.dataset.monthlySuffix;
       if (suffix) el.textContent = suffix;
     });
 

@@ -20,6 +20,8 @@
   --color-text-muted: #475569;
   --font-display: "Sora", sans-serif;
   --font-body: "DM Sans", sans-serif;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-glow: glow-pulse 4s ease-in-out infinite;
 }
 
 html {
